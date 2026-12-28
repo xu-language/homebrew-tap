@@ -4,30 +4,30 @@
 class Xu < Formula
   desc "Systems language with inferred ownership, zero GC, and M:N concurrency"
   homepage "https://xulang.org"
-  version "0.21.1"
+  version "0.21.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.1/xu-v0.21.1-macos-arm64.tar.gz"
-      sha256 "761c7dccfcddbea1553dca6cfa3ae0a51f8d5a00a046d122395d7174346ab82a"
+      url "https://github.com/xulang-org/xu/releases/download/v0.21.2/xu-v0.21.2-macos-arm64.tar.gz"
+      sha256 "582c9ae4a90dd5ca2cf349bdb0fd4635058c34c1a687ff914401bd9205545b00"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.1/xu-v0.21.1-macos-x64.tar.gz"
-      sha256 "ff1f7ef9b918f1125b769cae2bedf1c91bf14555e78d2b1f359c615496e91ce9"
+      url "https://github.com/xulang-org/xu/releases/download/v0.21.2/xu-v0.21.2-macos-x64.tar.gz"
+      sha256 "08ee9ec3a63feb0d15f58b177783f5059b745a38d82251c3c71e32d8fd937de7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.1/xu-v0.21.1-linux-arm64.tar.gz"
-      sha256 "d3ab09fd2d6b14e537eded0aa420f67f56a80ae5b316096ee825acaa96422c9e"
+      url "https://github.com/xulang-org/xu/releases/download/v0.21.2/xu-v0.21.2-linux-arm64.tar.gz"
+      sha256 "c83bdf41fe62473f6be8b44fa8b86f80bcf2e60fb02cc3df48a5b5e984161c6d"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.1/xu-v0.21.1-linux-x64.tar.gz"
-      sha256 "02811b0d98073a4709c841f621ebe4b21255f5e42c92c3a3a9dbf8299c062260"
+      url "https://github.com/xulang-org/xu/releases/download/v0.21.2/xu-v0.21.2-linux-x64.tar.gz"
+      sha256 "17ece082297befd7ab1534733eb788a26d433edc140a3c6b856e7caf5a79a94d"
     end
   end
 
