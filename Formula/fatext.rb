@@ -5,7 +5,7 @@ class Fatext < Formula
   desc "Single-binary CLI client for fatext.com (E2EE messaging, MCP, P2P tunnels)"
   homepage "https://fatext.com"
   version "2.3.2"
-  license :cannot_represent
+  license "MIT"
 
   on_macos do
     on_arm do
