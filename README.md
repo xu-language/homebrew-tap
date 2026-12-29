@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Official Homebrew tap for [`xulang-org`](https://github.com/xulang-org) CLI tools (`xu`, `xum`, `fatext`).
+Official Homebrew tap for [`xulang-org`](https://github.com/xulang-org) CLI tools (`xu`, `xum`, `prompt`, `fatext`).
 
 ## Formulas
 
@@ -29,6 +29,22 @@ xum doctor
 - **Source**: [`xulang-org/xum`](https://github.com/xulang-org/xum)
 - **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
 - **Verification**: Verified against release `SHA256SUMS` at [`xulang-org/xum/releases`](https://github.com/xulang-org/xum/releases)
+
+### `prompt` — Pure-Xu GPU/Framebuffer Terminal Emulator, VT500 Engine & `xush` Shell
+
+```sh
+brew install xulang-org/tap/prompt
+prompt --version
+prompt --smoke
+xush --version
+```
+
+- **Commands included**: `prompt`, `xush` (with bundled `assets/` fonts/icons and default `config.xun`)
+- **License**: MIT License
+- **Website**: [`prompt.xulang.org`](https://prompt.xulang.org)
+- **Source**: [`xulang-org/prompt`](https://github.com/xulang-org/prompt)
+- **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
+- **Verification**: Verified against release `SHA256SUMS.txt` at [`xulang-org/prompt/releases`](https://github.com/xulang-org/prompt/releases)
 
 ### `fatext` — Single-Binary CLI Client for `fatext.com`
 
