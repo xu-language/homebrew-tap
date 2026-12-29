@@ -1,39 +1,65 @@
 # homebrew-tap
 
-Official Homebrew tap for [`xulang-org`](https://github.com/xulang-org) CLI tools (`xu`, `xum`, `prompt`, `fatext`).
+Official Homebrew tap for [`xu-language`](https://github.com/xu-language) desktop apps (`prompt`, `forge`) and CLI tools (`xu`, `xum`, `prompt`, `fatext`).
 
-## Formulas
+## Desktop Apps (Casks — Recommended on macOS)
+
+Install native macOS `.app` bundles into `/Applications` so you can launch directly from Launchpad, Spotlight, Finder, or Dock (optional CLI wrappers are linked automatically into `PATH`):
+
+### `prompt` — 令台 Prompt Desktop Terminal Emulator (`Prompt.app`)
+
+```sh
+brew install --cask xu-language/tap/prompt
+```
+
+- **App**: `/Applications/Prompt.app` (also links `prompt` and `xush` CLI commands)
+- **Website**: [`prompt.xulang.org`](https://prompt.xulang.org)
+- **Source**: [`xu-language/prompt`](https://github.com/xu-language/prompt)
+- **Verification**: Verified against release `SHA256SUMS.txt` at [`xu-language/prompt/releases`](https://github.com/xu-language/prompt/releases)
+
+### `forge` — 天工 Forge Desktop Code & Text Editor (`Forge.app`)
+
+```sh
+brew install --cask xu-language/tap/forge
+```
+
+- **App**: `/Applications/Forge.app` (also links `forge` CLI command)
+- **Website**: [`forge.xulang.org`](https://forge.xulang.org)
+- **Source**: [`xu-language/forge`](https://github.com/xu-language/forge)
+- **Verification**: Verified against release `SHA256SUMS.txt` at [`xu-language/forge/releases`](https://github.com/xu-language/forge/releases)
+
+## Formulas (CLI Tools)
 
 ### `xu` — Xu Programming Language Toolchain & Command Suite
 
 ```sh
-brew install xulang-org/tap/xu
+brew install xu-language/tap/xu
 xu --version
 xu version --all
 ```
 
 - **Commands included**: `xu`, `xu-fmt`, `xu-doc`, `xu-map`, `xu-doctor`, `xu-lsp`, `xu-desktop`, `xu-phone`, `xu-native`, `xu-setup`, `xu-update`, `xu-xacp` (with bundled stdlib `src/`, `packages/`, and `xu_native.h`)
-- **Upgrade**: `brew upgrade xulang-org/tap/xu` (recommended over `xu update` for Homebrew-managed installs)
-- **Source**: [`xulang-org/xu`](https://github.com/xulang-org/xu)
+- **Upgrade**: `brew upgrade xu-language/tap/xu` (recommended over `xu update` for Homebrew-managed installs)
+- **Source**: [`xu-language/xu`](https://github.com/xu-language/xu)
 - **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
-- **Verification**: Verified against release `SHA256SUMS` at [`xulang-org/xu/releases`](https://github.com/xulang-org/xu/releases)
+- **Verification**: Verified against release `SHA256SUMS` at [`xu-language/xu/releases`](https://github.com/xu-language/xu/releases)
 
 ### `xum` — GPU-First Multi-Core Media & AI Engine
 
 ```sh
-brew install xulang-org/tap/xum
+brew install xu-language/tap/xum
 xum --version
 xum doctor
 ```
 
-- **Source**: [`xulang-org/xum`](https://github.com/xulang-org/xum)
+- **Source**: [`xu-language/xum`](https://github.com/xu-language/xum)
 - **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
-- **Verification**: Verified against release `SHA256SUMS` at [`xulang-org/xum/releases`](https://github.com/xulang-org/xum/releases)
+- **Verification**: Verified against release `SHA256SUMS` at [`xu-language/xum/releases`](https://github.com/xu-language/xum/releases)
 
-### `prompt` — Pure-Xu GPU/Framebuffer Terminal Emulator, VT500 Engine & `xush` Shell
+### `prompt` (CLI-only formula for Linux / headless)
 
 ```sh
-brew install xulang-org/tap/prompt
+brew install xu-language/tap/prompt
 prompt --version
 prompt --smoke
 xush --version
@@ -42,16 +68,15 @@ xush --version
 - **Commands included**: `prompt`, `xush` (with bundled `assets/` fonts/icons and default `config.xun`)
 - **License**: MIT License
 - **Website**: [`prompt.xulang.org`](https://prompt.xulang.org)
-- **Source**: [`xulang-org/prompt`](https://github.com/xulang-org/prompt)
+- **Source**: [`xu-language/prompt`](https://github.com/xu-language/prompt)
 - **Platforms**: macOS (`arm64` / `x64`), Linux (`arm64` / `x64`)
-- **Verification**: Verified against release `SHA256SUMS.txt` at [`xulang-org/prompt/releases`](https://github.com/xulang-org/prompt/releases)
 
 ### `fatext` — Single-Binary CLI Client for `fatext.com`
 
 ```sh
-brew install xulang-org/tap/fatext
+brew install xu-language/tap/fatext
 fatext --version
 ```
 
-- **Source**: [`xulang-org/fatext-cli`](https://github.com/xulang-org/fatext-cli)
+- **Source**: [`xu-language/fatext-cli`](https://github.com/xu-language/fatext-cli)
 - **Verification**: Verified against release `SHA256SUMS` at [`https://fatext.com/dl/SHA256SUMS`](https://fatext.com/dl/SHA256SUMS)

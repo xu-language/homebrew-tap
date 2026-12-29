@@ -9,24 +9,24 @@ class Xu < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.3/xu-v0.21.3-macos-arm64.tar.gz"
+      url "https://github.com/xu-language/xu/releases/download/v0.21.3/xu-v0.21.3-macos-arm64.tar.gz"
       sha256 "cb69af877ad0dd361e52cd46d344a029bcec417fd5fd6b4c13fd505433c0041a"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.3/xu-v0.21.3-macos-x64.tar.gz"
+      url "https://github.com/xu-language/xu/releases/download/v0.21.3/xu-v0.21.3-macos-x64.tar.gz"
       sha256 "518bbe022c4af407f33960f7f218a657ba0899c9b7580757edf202ead7baab8a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.3/xu-v0.21.3-linux-arm64.tar.gz"
+      url "https://github.com/xu-language/xu/releases/download/v0.21.3/xu-v0.21.3-linux-arm64.tar.gz"
       sha256 "c64bfad35d94407e75a62c85d6c1a68ebd5b1762470664548c733726a325f38a"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xu/releases/download/v0.21.3/xu-v0.21.3-linux-x64.tar.gz"
+      url "https://github.com/xu-language/xu/releases/download/v0.21.3/xu-v0.21.3-linux-x64.tar.gz"
       sha256 "b91ba325d7b9227bef3dc9a8859b1a8dc3f0958ea0ee0029cafa84a783706ed3"
     end
   end
@@ -71,7 +71,7 @@ class Xu < Formula
       environment variables.
 
       For Homebrew-managed installations, upgrade with:
-        brew upgrade xulang-org/tap/xu
+        brew upgrade xu-language/tap/xu
       instead of `xu update`.
     EOS
   end

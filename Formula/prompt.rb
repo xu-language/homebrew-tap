@@ -9,24 +9,24 @@ class Prompt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/xulang-org/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-arm64.tar.gz"
+      url "https://github.com/xu-language/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-arm64.tar.gz"
       sha256 "2766139d3cc625c977f17e60e9a0c4b870216e60b6207447d3bd4fc2bcd64fbf"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-x64.tar.gz"
+      url "https://github.com/xu-language/prompt/releases/download/v0.1.1/prompt-0.1.1-macos-x64.tar.gz"
       sha256 "c090d0e94a65506858eacda8b4db2ec55f05de2477cc060630ef921954c77229"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xulang-org/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-arm64.tar.gz"
+      url "https://github.com/xu-language/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-arm64.tar.gz"
       sha256 "eefa2ca70e394ce11eb0f270ff4c58bda1266e247d6e662f43d8d88ad0e56b24"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-x64.tar.gz"
+      url "https://github.com/xu-language/prompt/releases/download/v0.1.1/prompt-0.1.1-linux-x64.tar.gz"
       sha256 "011bed59c96f0ce8c67e526011cc98aabca544246dba8f210f554b23f209d20b"
     end
   end
